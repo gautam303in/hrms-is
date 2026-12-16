@@ -1,0 +1,9 @@
+Requirement
+PHP: >= 8.3.*
+MySQL: >= 8.0
+Node.js: >= 18.x
+Composer: >= 2.*
+Memory: >= 2GB RAM
+Storage: >= 10GB
+Web Server: Apache/Nginx
+SSL Certificate: Any Valid
